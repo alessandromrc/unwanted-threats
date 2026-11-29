@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T04:00:48.439Z",
+  "generated_at": "2026-11-29T05:00:51.386Z",
   "total": {
-    "ips": 149697,
-    "hosts": 406900,
-    "networks": 151475,
+    "ips": 149790,
+    "hosts": 406902,
+    "networks": 151568,
     "networks6": 90,
-    "tor_exit_nodes": 1262
+    "tor_exit_nodes": 1263
   },
   "per_feed": [
     {
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 531,
+        "hosts": 533,
         "networks": 0,
         "networks6": 0
       },
