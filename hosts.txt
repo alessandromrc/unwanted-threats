@@ -42054,7 +42054,6 @@ ajax-concil-20zr8.surge.sh
 ajax-email-lbo5h.surge.sh
 ajax-life-aexi.surge.sh
 ajax-wiki-oyos0.surge.sh
-ajax.googleaips.net
 ajax.graphwindows.com
 ajaxamster.cloudaccess.host
 ajaxfrance.com
@@ -116104,10 +116103,8 @@ bootspot.tk
 bootstrap-cdn.net
 bootstrap-maxcdn.beer
 bootstrapapplreplica.netlify.app
-bootstrapccdn.com
 bootstrapcdsome.xyz
 bootstrappedinfos.site
-bootstrapscdn.com
 bootstrapsdesign.000webhostapp.com
 bootstrup-cdn-ns.beer
 bootstrup-cdnmaper.beer
@@ -129151,7 +129148,6 @@ cdn.discrod.uk
 cdn.dragon.cere.network
 cdn.easyapple.diy
 cdn.falconworks.cc
-cdn.googleaips.net
 cdn.greetings.pictures
 cdn.hostingdomenii.com
 cdn.img.3b31adb2.pnalumni.dgitd.anchorbolnorth.com
@@ -129200,10 +129196,7 @@ cdnheicloudeuorg-1015.iaku-1.workers.dev
 cdnhot-whatsapp.69.ocry.com
 cdnic.duckagi.com
 cdnimg.act31.com
-cdnjs.bootstrapscdn.com
 cdnjs.cloudflane.com
-cdnjs.cloudflire.com
-cdnjs.cloudflire.net
 cdnln.pages.dev
 cdnmp.com
 cdnnews.hs-sites.com
@@ -138372,8 +138365,6 @@ code-ayaan.github.io
 code-beautify.com
 code-challenge-4-8of3g5ytx-sauelalmonte.vercel.app
 code-hub-stream.vercel.app
-code-jquery.com
-code-jquery.net
 code-verification-js.beer
 code-with-mahir.github.io
 code-with-neetflix-project.netlify.app
@@ -160262,6 +160253,7 @@ djaseel.club
 djb3ihdv.ktt55.my.id
 djb3oh.ktt55.my.id
 djba.com
+djbandcamp.com
 djbcustoms.ca.paintechnology.in
 djbe8u.dew4.my.id
 djbenezndxkhnlazvindlnqxmrpuscauauyp-dot-solar-vertex-285913.rj.r.appspot.com
@@ -206044,6 +206036,7 @@ glomaria.xyz
 glomundane.com
 glomuzop.cc
 glon-meta-bro-biz.pages.dev
+glonas.am
 glonjas.org
 gloogleclokcloomaklonaklo.blogspot.com
 glooint.biz
@@ -267635,6 +267628,7 @@ lilianw.cf
 lilibaaidcutoffallnow.fabrizioe95.workers.dev
 lilinworld.com
 lilit4prez.com
+lilith-baseofknowledge.com
 lilithandeveofficial.com
 lilithandeveofficial.id
 lilithandeveofficial.online
@@ -274333,6 +274327,7 @@ loureiru.lol
 lourohamiv.blog
 lousagomes.pt
 louskjd278ds6589sdlsdl.somee.com
+lousyprint.eu
 louterpromoveren.nl
 loutkpzoqfvcijms-dot-owaonk399399393.uk.r.appspot.com
 louuytfui.com
@@ -288332,7 +288327,6 @@ mc.4fleux.blog
 mc.emtaservices.com
 mc.heyiwei.net
 mc.knowledgeart.org
-mc.yadnex.net
 mc.yandex.ru
 mc2-ten.vercel.app
 mc2casgma3.temp.swtest.ru
@@ -301863,6 +301857,7 @@ mo-postoffice.com
 mo-servis.com
 mo-sumbatl.ru
 mo.asiakasino.org
+mo.banteng238.com
 mo.di4jengkhan.com
 mo.go33.org
 mo0k9.com
@@ -319864,6 +319859,7 @@ noncustdaps.com
 nondero.000webhostapp.com
 nondescript-button.surge.sh
 nondsproiz.xyz
+none.tail74cf4.ts.net
 nonedu2.go.th
 nonenonenonennonenone.blogspot.be
 nonenonenonennonenone.blogspot.sn
@@ -387779,7 +387775,6 @@ starviewmainetpro.pages.dev
 starvixos.com
 starworkscop.com
 stashngrab.com
-stat.keitaro.company
 stat.nyisztor.com.au
 stat9.wintergroup.one
 statdynamic.com
@@ -392865,6 +392860,12 @@ towinga9.com
 towinginculvercity.com
 town16.com
 towsl.msyoxvxe.es
+tox.abilinski.com
+tox.initramfs.io
+tox1.mf-net.eu
+tox2.mf-net.eu
+tox3.mf-net.eu
+tox4.mf-net.eu
 toy-son.top
 toyota-vietnam.vn
 toyotahiroshimatancang.com
@@ -403028,6 +403029,8 @@ www.elisirdelbenessere.it
 www.english-teachers.it
 www.epicly.digital
 www.ericlinesdesign.com
+www.ern-register.de
+www.ern-system.de
 www.estanciadayargentina.com
 www.etnorais.es
 www.everynameinhistoryisi.net
@@ -403178,6 +403181,7 @@ www.kkpsialpha.com
 www.kmaa.at
 www.kmdhalen.be
 www.knrd2up67onim5epfcxgvx.net
+www.kommunal-vergabe.de
 www.koreank9rescue.org
 www.kp2-3ur6pe4r8i2hj5.com
 www.kpm-engineering.space
@@ -403207,6 +403211,8 @@ www.local7.it
 www.loqinmicofstloine.icu
 www.lowbudgetmovers.net
 www.lsexctodyiaygkqr2.cc
+www.lvr-system.de
+www.lvz-system.de
 www.lz81ugazc-3rxi-1draiesh.org
 www.m4imi4w.space
 www.maidstoneremovals.co.uk
@@ -403452,6 +403458,7 @@ www.vbix6zw2k7b1tsccegyt4eyn.live
 www.veghelinbeeld.nl
 www.vera-nature.com
 www.verbodentoegang.nl
+www.vergabe-zentral.de
 www.verifier.live
 www.verkeersschoolsociety.nl
 www.vexonmods.shop
