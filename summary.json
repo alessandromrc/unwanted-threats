@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T02:00:48.886Z",
+  "generated_at": "2026-12-05T03:00:44.336Z",
   "total": {
-    "ips": 191915,
-    "hosts": 405688,
-    "networks": 193718,
+    "ips": 186866,
+    "hosts": 405687,
+    "networks": 188669,
     "networks6": 90,
-    "tor_exit_nodes": 1286
+    "tor_exit_nodes": 1285
   },
   "per_feed": [
     {
@@ -61,7 +61,7 @@
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
       "type": "csv_like_ip",
       "counts": {
-        "ips": 184367,
+        "ips": 182153,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 25189,
+        "hosts": 25188,
         "networks": 0,
         "networks6": 0
       },
