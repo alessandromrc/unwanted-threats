@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T14:00:40.704Z",
+  "generated_at": "2026-12-08T15:00:37.716Z",
   "total": {
-    "ips": 158410,
-    "hosts": 409344,
-    "networks": 160208,
-    "networks6": 91,
-    "tor_exit_nodes": 1287
+    "ips": 158506,
+    "hosts": 409345,
+    "networks": 160304,
+    "networks6": 90,
+    "tor_exit_nodes": 1289
   },
   "per_feed": [
     {
@@ -112,7 +112,7 @@
         "ips": 0,
         "hosts": 0,
         "networks": 0,
-        "networks6": 91
+        "networks6": 90
       },
       "error": null
     },
@@ -146,7 +146,7 @@
       "type": "plain_domain",
       "counts": {
         "ips": 0,
-        "hosts": 380866,
+        "hosts": 380867,
         "networks": 0,
         "networks6": 0
       },
