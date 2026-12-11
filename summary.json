@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T23:00:46.377Z",
+  "generated_at": "2026-12-11T00:01:15.294Z",
   "total": {
-    "ips": 163844,
-    "hosts": 408949,
-    "networks": 165644,
+    "ips": 164000,
+    "hosts": 408950,
+    "networks": 165800,
     "networks6": 90,
     "tor_exit_nodes": 1316
   },
@@ -37,12 +37,12 @@
       "url": "https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 0,
+        "ips": 5,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": "Failed to download https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt: 504 Gateway Time-out"
+      "error": null
     },
     {
       "name": "urlhaus_hostfile",
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 27335,
+        "hosts": 27336,
         "networks": 0,
         "networks6": 0
       },
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 25705,
+        "ips": 25736,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
