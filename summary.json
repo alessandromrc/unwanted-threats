@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T10:00:49.129Z",
+  "generated_at": "2026-12-12T11:00:42.503Z",
   "total": {
-    "ips": 160378,
+    "ips": 160512,
     "hosts": 408715,
-    "networks": 162177,
+    "networks": 162311,
     "networks6": 90,
     "tor_exit_nodes": 1343
   },
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 483,
+        "hosts": 482,
         "networks": 0,
         "networks6": 0
       },
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 27125,
+        "hosts": 27126,
         "networks": 0,
         "networks6": 0
       },
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 25149,
+        "ips": 25029,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
@@ -157,7 +157,7 @@
       "url": "https://feed.moyai.one",
       "type": "plain_ip",
       "counts": {
-        "ips": 4768,
+        "ips": 4859,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
