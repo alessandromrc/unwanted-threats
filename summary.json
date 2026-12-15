@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T07:02:15.104Z",
+  "generated_at": "2026-12-15T08:00:40.091Z",
   "total": {
-    "ips": 157645,
-    "hosts": 405419,
-    "networks": 159447,
+    "ips": 157756,
+    "hosts": 405414,
+    "networks": 159558,
     "networks6": 90,
     "tor_exit_nodes": 1363
   },
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 492,
+        "hosts": 486,
         "networks": 0,
         "networks6": 0
       },
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 23840,
+        "hosts": 23841,
         "networks": 0,
         "networks6": 0
       },
