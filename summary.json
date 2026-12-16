@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T10:00:53.757Z",
+  "generated_at": "2026-12-16T11:01:01.214Z",
   "total": {
-    "ips": 156160,
-    "hosts": 381183,
-    "networks": 157958,
+    "ips": 156274,
+    "hosts": 405659,
+    "networks": 158072,
     "networks6": 90,
     "tor_exit_nodes": 1363
   },
@@ -50,11 +50,11 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 0,
+        "hosts": 513,
         "networks": 0,
         "networks6": 0
       },
-      "error": "Failed to download https://urlhaus-api.abuse.ch/v2/files/exports/<REDACTED>/hostfile.txt: 502 Bad Gateway"
+      "error": null
     },
     {
       "name": "ipsum",
@@ -74,11 +74,11 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 0,
+        "hosts": 24063,
         "networks": 0,
         "networks6": 0
       },
-      "error": "Failed to download https://threatfox-api.abuse.ch/v2/files/exports/<REDACTED>/hostfile.txt: 502 Bad Gateway"
+      "error": null
     },
     {
       "name": "dshield_7d",
