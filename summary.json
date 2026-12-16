@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T09:00:45.697Z",
+  "generated_at": "2026-12-16T10:00:53.757Z",
   "total": {
-    "ips": 155957,
-    "hosts": 405655,
-    "networks": 157755,
+    "ips": 156160,
+    "hosts": 381183,
+    "networks": 157958,
     "networks6": 90,
     "tor_exit_nodes": 1363
   },
@@ -50,11 +50,11 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 513,
+        "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": null
+      "error": "Failed to download https://urlhaus-api.abuse.ch/v2/files/exports/<REDACTED>/hostfile.txt: 502 Bad Gateway"
     },
     {
       "name": "ipsum",
@@ -74,11 +74,11 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 24059,
+        "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": null
+      "error": "Failed to download https://threatfox-api.abuse.ch/v2/files/exports/<REDACTED>/hostfile.txt: 502 Bad Gateway"
     },
     {
       "name": "dshield_7d",
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 24114,
+        "ips": 24143,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
@@ -157,7 +157,7 @@
       "url": "https://feed.moyai.one",
       "type": "plain_ip",
       "counts": {
-        "ips": 5018,
+        "ips": 4970,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
