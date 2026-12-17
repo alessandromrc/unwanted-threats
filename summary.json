@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T13:03:04.039Z",
+  "generated_at": "2026-12-17T14:00:37.276Z",
   "total": {
-    "ips": 152892,
-    "hosts": 405989,
-    "networks": 154689,
+    "ips": 157584,
+    "hosts": 406058,
+    "networks": 159383,
     "networks6": 91,
-    "tor_exit_nodes": 1362
+    "tor_exit_nodes": 1346
   },
   "per_feed": [
     {
@@ -13,12 +13,12 @@
       "url": "https://mcfp.felk.cvut.cz/publicDatasets/CTU-AIPP-BlackList/Todays-Blacklists/AIP_historical_blacklist_prioritized_by_newest_attackers.csv",
       "type": "csv_ip",
       "counts": {
-        "ips": 0,
+        "ips": 10640,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": "request to https://mcfp.felk.cvut.cz/publicDatasets/CTU-AIPP-BlackList/Todays-Blacklists/AIP_historical_blacklist_prioritized_by_newest_attackers.csv failed, reason: connect ETIMEDOUT 147.32.82.194:443"
+      "error": null
     },
     {
       "name": "adblock_nocoin_hosts",
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 529,
+        "hosts": 527,
         "networks": 0,
         "networks6": 0
       },
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 24386,
+        "hosts": 24459,
         "networks": 0,
         "networks6": 0
       },
@@ -99,7 +99,7 @@
       "counts": {
         "ips": 0,
         "hosts": 0,
-        "networks": 1753,
+        "networks": 1755,
         "networks6": 0
       },
       "error": null
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 26768,
+        "ips": 26876,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
