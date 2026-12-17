@@ -64,6 +64,7 @@
 /ipv6/firewall/address-list add list=unwanted-threats address=2a0d:e7c7:ffff::/48 comment="unwanted-threats/mikrotik" timeout=48h;
 /ipv6/firewall/address-list add list=unwanted-threats address=2a0e:b107:1a10::/44 comment="unwanted-threats/mikrotik" timeout=48h;
 /ipv6/firewall/address-list add list=unwanted-threats address=2a0f:1580::/32 comment="unwanted-threats/mikrotik" timeout=48h;
+/ipv6/firewall/address-list add list=unwanted-threats address=2a0f:8a40::/29 comment="unwanted-threats/mikrotik" timeout=48h;
 /ipv6/firewall/address-list add list=unwanted-threats address=2a10:2f01:215::/48 comment="unwanted-threats/mikrotik" timeout=48h;
 /ipv6/firewall/address-list add list=unwanted-threats address=2a10:9700::/29 comment="unwanted-threats/mikrotik" timeout=48h;
 /ipv6/firewall/address-list add list=unwanted-threats address=2a11:2081::/32 comment="unwanted-threats/mikrotik" timeout=48h;
