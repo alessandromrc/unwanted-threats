@@ -59390,7 +59390,6 @@ api-connects.pages.dev
 api-dns.org
 api-docs.sepa-00980-force-drop.oa.r.appspot.com
 api-eu.targetx.com
-api-ext.bixbitemarketing.com
 api-fixdapps.pages.dev
 api-fixweb3.com
 api-get-bit.top
@@ -140067,7 +140066,6 @@ coldlandscolts.uk
 coldlookweb.pages.dev
 coldpath.onpressidium.com
 coldstreamstudio.com
-coldtechreview.vip
 coleccionables.mercadolibre.com.mx
 colect-item345.duckdns.org
 colectionnew.3utilities.com
@@ -157986,7 +157984,6 @@ dgcuczkdbrruydoc-dot-millinium.ey.r.appspot.com
 dgcwnvcxnoukukvhrgvqehjtdjvakrzdwbpr-dot-solar-vertex-285913.rj.r.appspot.com
 dgdazvzwef.duckdns.org
 dgde.diugnqz.presse.ci
-dgdf.nimographic.com
 dgdfdgd123ml.weebly.com
 dgdfgd2345454.blogspot.com.co
 dgdfgd2345454.blogspot.com.eg
@@ -171753,7 +171750,6 @@ eligibletax.co.uk
 eligiorbautista.github.io
 elihuburritt.com
 eliior.cf
-elijahwgummer.baby
 eliminationviolation.vercel.app
 eliminative-sons.000webhostapp.com
 elimupi.com
@@ -208390,7 +208386,6 @@ google.xn--ccounts-8m4c.com
 google.yuwenzhen.workers.dev
 google.zunongk.shop
 google01.easy.co
-google2oauth.com
 google561.com
 googleaccount-tanzania.duckdns.org
 googleaccountmirror.iamsystem32.workers.dev
@@ -287513,6 +287508,7 @@ marketsconfidential.mobi
 marketsplacemeta.web.app
 marketsquare.biz
 marketstallsaustralia.com.au
+marketstation.co.za
 marketstormtechmind.vercel.app
 marketstreetcabinets.com
 markettplace-item-2489762849365073578925782.1800gastro.com.au
@@ -320673,8 +320669,6 @@ node.smarteresolver.com
 node.tutor-lens77.xyz
 node2bind.tech
 node3.meadowrhythm.xyz
-node54group.com
-node66group.pro
 nodeaccessactivation.live
 nodeapend.online
 nodeappfixs.com
@@ -404024,6 +404018,7 @@ www.caesarjaco.co.id
 www.calanchidiclavesana.it
 www.canaza7epbbtducao-ve0s.cc
 www.capecomposite.co.za
+www.capodacquaviva.it
 www.cardockclassics.com
 www.carloniimmobiliare.it
 www.carmendeaguirre.com
