@@ -2736,6 +2736,7 @@
 10tips.online
 10uc9000uc.duckdns.org
 10usgats.com
+10wavesfromathens.gr
 10xdigitalfirm.com
 10xenergy.co.za
 10xsea34dsd.co.vu
@@ -227178,7 +227179,6 @@ host.connectedsoundsites.com
 host.jungara.com.au
 host.omni4africa.com
 host.phdt.lk
-host.serveminecraft.net
 host10.click
 host12.dnsinweb.com
 host15.standardseoservices.com
@@ -242318,7 +242318,6 @@ iplstudio.hu
 iplus.filgen-jp.com
 ipluscreations.com
 iplusprima.life
-iplzbag0.shartbandi.casino
 ipm-sharepoint.com
 ipmed.ru
 ipmoyu.com
