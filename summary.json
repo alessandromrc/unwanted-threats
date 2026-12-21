@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T22:00:53.596Z",
+  "generated_at": "2026-12-21T23:00:44.072Z",
   "total": {
-    "ips": 163749,
-    "hosts": 407692,
-    "networks": 165554,
+    "ips": 163895,
+    "hosts": 26646,
+    "networks": 165700,
     "networks6": 91,
-    "tor_exit_nodes": 1347
+    "tor_exit_nodes": 1348
   },
   "per_feed": [
     {
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 559,
+        "hosts": 557,
         "networks": 0,
         "networks6": 0
       },
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 25945,
+        "hosts": 25931,
         "networks": 0,
         "networks6": 0
       },
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 28406,
+        "ips": 27489,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
@@ -146,11 +146,11 @@
       "type": "plain_domain",
       "counts": {
         "ips": 0,
-        "hosts": 381041,
+        "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": null
+      "error": "Failed to download https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt: 404 Not Found"
     },
     {
       "name": "moyaifeed",
