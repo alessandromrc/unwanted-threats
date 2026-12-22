@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T14:00:56.332Z",
+  "generated_at": "2026-12-22T15:00:44.355Z",
   "total": {
-    "ips": 164139,
-    "hosts": 26797,
-    "networks": 165950,
+    "ips": 164453,
+    "hosts": 26801,
+    "networks": 166263,
     "networks6": 91,
     "tor_exit_nodes": 1352
   },
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 549,
+        "hosts": 561,
         "networks": 0,
         "networks6": 0
       },
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 26067,
+        "hosts": 26065,
         "networks": 0,
         "networks6": 0
       },
@@ -99,7 +99,7 @@
       "counts": {
         "ips": 0,
         "hosts": 0,
-        "networks": 1768,
+        "networks": 1767,
         "networks6": 0
       },
       "error": null
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 29200,
+        "ips": 29448,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
