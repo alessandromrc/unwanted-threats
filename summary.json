@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T02:00:54.912Z",
+  "generated_at": "2026-12-23T03:00:48.689Z",
   "total": {
-    "ips": 166137,
-    "hosts": 26662,
-    "networks": 167947,
+    "ips": 160945,
+    "hosts": 26656,
+    "networks": 162755,
     "networks6": 91,
     "tor_exit_nodes": 1353
   },
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 568,
+        "hosts": 559,
         "networks": 0,
         "networks6": 0
       },
@@ -61,7 +61,7 @@
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
       "type": "csv_like_ip",
       "counts": {
-        "ips": 157130,
+        "ips": 156132,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 25910,
+        "hosts": 25912,
         "networks": 0,
         "networks6": 0
       },
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 29131,
+        "ips": 29162,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
