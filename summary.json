@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T03:00:44.832Z",
+  "generated_at": "2026-12-25T04:00:48.295Z",
   "total": {
-    "ips": 39260,
+    "ips": 154883,
     "hosts": 25488,
-    "networks": 41070,
+    "networks": 156693,
     "networks6": 91,
     "tor_exit_nodes": 1348
   },
@@ -61,12 +61,12 @@
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
       "type": "csv_like_ip",
       "counts": {
-        "ips": 0,
+        "ips": 149931,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": "Failed to download https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt: 503 Backend.max_conn reached"
+      "error": null
     },
     {
       "name": "threatfox_hostfile",
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 26043,
+        "ips": 26036,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
