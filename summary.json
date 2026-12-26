@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T14:00:42.662Z",
+  "generated_at": "2026-12-26T15:00:34.078Z",
   "total": {
-    "ips": 158519,
-    "hosts": 25503,
-    "networks": 160328,
+    "ips": 158645,
+    "hosts": 25502,
+    "networks": 160412,
     "networks6": 91,
-    "tor_exit_nodes": 1346
+    "tor_exit_nodes": 1345
   },
   "per_feed": [
     {
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 593,
+        "hosts": 584,
         "networks": 0,
         "networks6": 0
       },
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 24734,
+        "hosts": 24741,
         "networks": 0,
         "networks6": 0
       },
@@ -87,10 +87,10 @@
       "counts": {
         "ips": 0,
         "hosts": 0,
-        "networks": 47,
+        "networks": 0,
         "networks6": 0
       },
-      "error": null
+      "error": "Failed to download https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/dshield_7d.netset: 503 Backend.max_conn reached"
     },
     {
       "name": "spamhaus_drop",
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 25593,
+        "ips": 25611,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
@@ -150,14 +150,14 @@
         "networks": 0,
         "networks6": 0
       },
-      "error": "Failed to download https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt: 404 Not Found"
+      "error": "Failed to download https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE.txt: 503 Backend.max_conn reached"
     },
     {
       "name": "moyaifeed",
       "url": "https://feed.moyai.one",
       "type": "plain_ip",
       "counts": {
-        "ips": 6076,
+        "ips": 6254,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
