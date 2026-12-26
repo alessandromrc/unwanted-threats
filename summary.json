@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T09:00:38.737Z",
+  "generated_at": "2026-12-26T10:00:44.168Z",
   "total": {
-    "ips": 157976,
-    "hosts": 25481,
-    "networks": 159785,
+    "ips": 158043,
+    "hosts": 25176,
+    "networks": 159852,
     "networks6": 91,
     "tor_exit_nodes": 1348
   },
@@ -26,11 +26,11 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 312,
+        "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": null
+      "error": "Failed to download https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt: 503 Backend.max_conn reached"
     },
     {
       "name": "emerging_block_ips",
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 590,
+        "hosts": 591,
         "networks": 0,
         "networks6": 0
       },
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 24715,
+        "hosts": 24721,
         "networks": 0,
         "networks6": 0
       },
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 25791,
+        "ips": 25591,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
