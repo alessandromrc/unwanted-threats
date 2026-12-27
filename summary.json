@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T09:00:43.152Z",
+  "generated_at": "2026-12-27T10:00:46.453Z",
   "total": {
-    "ips": 156075,
-    "hosts": 26815,
-    "networks": 157884,
+    "ips": 156170,
+    "hosts": 26844,
+    "networks": 157937,
     "networks6": 91,
-    "tor_exit_nodes": 1344
+    "tor_exit_nodes": 1343
   },
   "per_feed": [
     {
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 585,
+        "hosts": 586,
         "networks": 0,
         "networks6": 0
       },
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 26050,
+        "hosts": 26078,
         "networks": 0,
         "networks6": 0
       },
@@ -87,10 +87,10 @@
       "counts": {
         "ips": 0,
         "hosts": 0,
-        "networks": 47,
+        "networks": 0,
         "networks6": 0
       },
-      "error": null
+      "error": "Failed to download https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/dshield_7d.netset: 503 Backend.max_conn reached"
     },
     {
       "name": "spamhaus_drop",
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 24693,
+        "ips": 24647,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
@@ -157,7 +157,7 @@
       "url": "https://feed.moyai.one",
       "type": "plain_ip",
       "counts": {
-        "ips": 6340,
+        "ips": 6260,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
