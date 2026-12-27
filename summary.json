@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T10:00:46.453Z",
+  "generated_at": "2026-12-27T11:00:39.845Z",
   "total": {
-    "ips": 156170,
-    "hosts": 26844,
-    "networks": 157937,
+    "ips": 156227,
+    "hosts": 26843,
+    "networks": 158036,
     "networks6": 91,
     "tor_exit_nodes": 1343
   },
@@ -50,7 +50,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 586,
+        "hosts": 585,
         "networks": 0,
         "networks6": 0
       },
@@ -87,10 +87,10 @@
       "counts": {
         "ips": 0,
         "hosts": 0,
-        "networks": 0,
+        "networks": 47,
         "networks6": 0
       },
-      "error": "Failed to download https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/dshield_7d.netset: 503 Backend.max_conn reached"
+      "error": null
     },
     {
       "name": "spamhaus_drop",
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 24647,
+        "ips": 24587,
         "hosts": 0,
         "networks": 0,
         "networks6": 0

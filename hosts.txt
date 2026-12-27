@@ -21314,7 +21314,6 @@ stati-fy.sbs
 static-assetcdn.buzz
 static-js.com
 static.cdns.space
-static.ilclock.com
 static.quorashift.cc
 static.sparechange.io
 static.stacksupport.cc
