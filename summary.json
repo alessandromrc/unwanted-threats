@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T23:00:49.833Z",
+  "generated_at": "2026-12-29T00:01:05.776Z",
   "total": {
-    "ips": 38901,
-    "hosts": 26742,
-    "networks": 40712,
+    "ips": 161612,
+    "hosts": 26746,
+    "networks": 163423,
     "networks6": 91,
     "tor_exit_nodes": 1344
   },
@@ -37,12 +37,12 @@
       "url": "https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 0,
+        "ips": 5,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": "Failed to download https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt: 504 Gateway Time-out"
+      "error": null
     },
     {
       "name": "urlhaus_hostfile",
@@ -61,12 +61,12 @@
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
       "type": "csv_like_ip",
       "counts": {
-        "ips": 0,
+        "ips": 153868,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": "Failed to download https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt: 503 Backend.max_conn reached"
+      "error": null
     },
     {
       "name": "threatfox_hostfile",
@@ -74,7 +74,7 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 26020,
+        "hosts": 26024,
         "networks": 0,
         "networks6": 0
       },
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 24956,
+        "ips": 25446,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
