@@ -2205,6 +2205,7 @@ admin.1to2.net
 admin.auuabuub.top
 admin.balancecampus.today
 admin.byte.in.ua
+admin.cognicase.sidewalkdevelopers.io
 admin.dffedfehy.beer
 admin.gestroom.it
 admin.hebaodan.me
@@ -4091,6 +4092,7 @@ barikadeuku.freedev.app
 baritepantheon.info
 barmaleieba.lol
 barn.blinqueofficial.com
+barracudaapp.top
 barracudanetwork.aadteg.org
 barrakudafirewallcheck.cloud
 barselona88.org
@@ -6211,6 +6213,7 @@ coffee.wiwgf.workers.dev
 coffeeshopcrawler.com
 coffeetocode.duckdns.org
 coffiimg.beer
+cognicase.sidewalkdevelopers.io
 cogniclearplus.com
 cognigenpluss.com
 cogniserge.us
@@ -10689,6 +10692,7 @@ h1r.brslot.net
 h1r.loloxsm188.top
 h1v48ygy.eng-usa-neurowave.com
 h1zhr28q.usa-lipogummy.com
+h2.buktijoss.org
 h2i7u6w3.shop-nervealive.com
 h3a6i.qqthe9.com
 h3cyc1or.betturkey.bet
@@ -13861,7 +13865,6 @@ lomaazul.com
 lombaidi.lol
 lomejordesalamanca.es
 lonajkuvbng.cfd
-londonairportstransfer.co.uk
 longbeachmartialarts.com
 longhornlodgemo.com
 longlifekin.duckdns.org
@@ -17469,7 +17472,6 @@ pl.5-rt.org
 pl.whking.club
 placebetweenphotos.us
 plagem.instrumentocontrabaixo.cfd
-plaguec2.cc
 plain-wood-6829.aasya.workers.dev
 plainhorizon.org
 planecorn.xyz
@@ -22748,7 +22750,6 @@ updatemc.twilightparadox.com
 updates-onyx.org
 updates.howclens.com
 updates.rootwave.cc
-updatesrv.net
 updatewindows.gotdns.ch
 updbwip.samoamotors.net
 updpkg.net
@@ -23821,7 +23822,6 @@ web-6e21b517.cf-kfi0rtfq.workers.dev
 web-74283803.malgorzata-bil.workers.dev
 web-87f44b7f.cf-s81dizjo.workers.dev
 web-8b0c66ce.cf-arb0t91x.workers.dev
-web-analyzer-serv32.com
 web-api-cf.sbs
 web-b1e106a2.cf-fhkzvkow.workers.dev
 web-b8307026.cf-jscexsup.workers.dev
