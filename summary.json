@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T23:00:51.628Z",
+  "generated_at": "2026-12-30T00:01:01.934Z",
   "total": {
-    "ips": 160608,
-    "hosts": 26407,
-    "networks": 162418,
+    "ips": 160700,
+    "hosts": 312,
+    "networks": 162510,
     "networks6": 91,
     "tor_exit_nodes": 1347
   },
@@ -50,11 +50,11 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 554,
+        "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": null
+      "error": "Failed to download https://urlhaus-api.abuse.ch/v2/files/exports/<REDACTED>/hostfile.txt: 502 Bad Gateway"
     },
     {
       "name": "ipsum",
@@ -74,11 +74,11 @@
       "type": "hosts",
       "counts": {
         "ips": 0,
-        "hosts": 25690,
+        "hosts": 0,
         "networks": 0,
         "networks6": 0
       },
-      "error": null
+      "error": "Failed to download https://threatfox-api.abuse.ch/v2/files/exports/<REDACTED>/hostfile.txt: 502 Bad Gateway"
     },
     {
       "name": "dshield_7d",
@@ -133,7 +133,7 @@
       "url": "https://lists.blocklist.de/lists/all.txt",
       "type": "plain_ip",
       "counts": {
-        "ips": 26380,
+        "ips": 26363,
         "hosts": 0,
         "networks": 0,
         "networks6": 0
